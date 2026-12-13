@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#FEF2F2"/>
+  <path d="M150 150 C140 84 195 50 250 68 C262 128 214 166 150 150 Z" fill="#22C55E" opacity="0.92"/>
+  <path d="M150 150 Q198 112 246 72" stroke="#DCFCE7" stroke-width="3" fill="none"/>
+  <circle cx="186" cy="108" r="11" fill="#FEF2F2"/><circle cx="216" cy="132" r="9" fill="#FEF2F2"/><circle cx="204" cy="96" r="5" fill="#991B1B"/>
+  <text x="200" y="202" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#374151" text-anchor="middle" letter-spacing="1.2">PEST DAMAGE REF.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#FEF3C7"/>
+  <path d="M0 95 Q100 80 200 95 T400 88 L400 220 L0 220 Z" fill="#B48F6B"/>
+  <path d="M0 132 Q120 120 240 135 T400 128 L400 220 L0 220 Z" fill="#8C6A4A"/>
+  <path d="M0 172 Q140 162 280 175 T400 168 L400 220 L0 220 Z" fill="#6B4E35"/>
+  <g fill="#FFFFFF" opacity="0.18">
+    <circle cx="80" cy="118" r="5"/><circle cx="150" cy="150" r="4"/><circle cx="290" cy="122" r="6"/><circle cx="330" cy="160" r="4"/><circle cx="220" cy="185" r="5"/>
+  </g>
+  <g transform="translate(182, 42)">
+    <path d="M18 52 L18 22" stroke="#166534" stroke-width="5" stroke-linecap="round"/>
+    <path d="M18 30 C4 30 0 20 0 10 C10 10 18 18 18 30 Z" fill="#22C55E"/>
+    <path d="M18 24 C32 24 36 14 36 4 C26 4 18 12 18 24 Z" fill="#16A34A"/>
+  </g>
+  <text x="200" y="206" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5" opacity="0.9">ALLUVIAL SOIL</text>
+</svg>

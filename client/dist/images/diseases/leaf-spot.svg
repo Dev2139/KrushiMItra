@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#FEF3C7"/>
+  <path d="M150 150 C140 84 195 50 250 68 C262 128 214 166 150 150 Z" fill="#22C55E" opacity="0.92"/>
+  <path d="M150 150 Q198 112 246 72" stroke="#DCFCE7" stroke-width="3" fill="none"/>
+  <circle cx="182" cy="108" r="10" fill="#92400E"/><circle cx="218" cy="124" r="12" fill="#78350F"/><circle cx="198" cy="144" r="8" fill="#B45309"/>
+  <text x="200" y="202" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#374151" text-anchor="middle" letter-spacing="1.2">LEAF SPOT REFERENCE</text>
+</svg>

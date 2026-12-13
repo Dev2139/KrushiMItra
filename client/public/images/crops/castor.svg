@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="g-castor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FEE7"/>
+      <stop offset="100%" stop-color="#ECFCCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#g-castor)"/>
+  <circle cx="200" cy="125" r="78" fill="#FFFFFF" opacity="0.55"/>
+  <line x1="200" y1="96" x2="200" y2="195" stroke="#3F6212" stroke-width="6"/><circle cx="182" cy="108" r="14" fill="#65A30D"/><circle cx="218" cy="108" r="14" fill="#4D7C0F"/><circle cx="200" cy="84" r="14" fill="#84CC16"/><circle cx="200" cy="126" r="12" fill="#4D7C0F"/><path d="M200 162 L152 146 M200 162 L248 146" stroke="#3F6212" stroke-width="5" stroke-linecap="round"/>
+  <text x="200" y="226" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#3F6212" text-anchor="middle" letter-spacing="1.5">CASTOR</text>
+</svg>

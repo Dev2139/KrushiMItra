@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="g-wheat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FEF08A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#g-wheat)"/>
+  <circle cx="200" cy="125" r="78" fill="#FFFFFF" opacity="0.55"/>
+  <line x1="200" y1="62" x2="200" y2="192" stroke="#A16207" stroke-width="5" stroke-linecap="round"/><g fill="#D97706"><ellipse cx="184" cy="86" rx="14" ry="7" transform="rotate(-35 184 86)"/><ellipse cx="216" cy="86" rx="14" ry="7" transform="rotate(35 216 86)"/><ellipse cx="182" cy="112" rx="15" ry="7" transform="rotate(-35 182 112)"/><ellipse cx="218" cy="112" rx="15" ry="7" transform="rotate(35 218 112)"/><ellipse cx="182" cy="138" rx="15" ry="7" transform="rotate(-35 182 138)"/><ellipse cx="218" cy="138" rx="15" ry="7" transform="rotate(35 218 138)"/></g>
+  <text x="200" y="226" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#A16207" text-anchor="middle" letter-spacing="1.5">WHEAT</text>
+</svg>

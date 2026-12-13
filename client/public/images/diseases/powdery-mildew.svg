@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#F1F5F9"/>
+  <path d="M150 150 C140 84 195 50 250 68 C262 128 214 166 150 150 Z" fill="#16A34A" opacity="0.92"/>
+  <path d="M150 150 Q198 112 246 72" stroke="#DCFCE7" stroke-width="3" fill="none"/>
+  <g fill="#FFFFFF" opacity="0.88"><circle cx="184" cy="104" r="14"/><circle cx="212" cy="116" r="18"/><circle cx="192" cy="136" r="13"/></g>
+  <text x="200" y="202" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#374151" text-anchor="middle" letter-spacing="1.2">POWDERY MILDEW REF.</text>
+</svg>

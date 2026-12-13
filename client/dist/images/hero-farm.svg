@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <defs>
+    <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BBF7D0"/>
+      <stop offset="55%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" rx="28" fill="url(#heroSky)"/>
+  <!-- Sun -->
+  <circle cx="620" cy="128" r="68" fill="#FDE68A" opacity="0.55"/>
+  <circle cx="620" cy="128" r="46" fill="#FBBF24"/>
+  <!-- Soft clouds -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="180" cy="110" rx="54" ry="20"/>
+    <ellipse cx="220" cy="100" rx="34" ry="18"/>
+    <ellipse cx="430" cy="86" rx="46" ry="16"/>
+    <ellipse cx="465" cy="78" rx="28" ry="15"/>
+  </g>
+  <!-- Distant hills -->
+  <path d="M0 300 Q180 200 390 285 T800 260 L800 540 L0 540 Z" fill="#86EFAC"/>
+  <path d="M0 340 Q240 245 480 325 T800 305 L800 540 L0 540 Z" fill="url(#hill1)"/>
+  <path d="M0 395 Q210 325 420 390 T800 365 L800 540 L0 540 Z" fill="url(#hill2)"/>
+  <!-- Furrow rows -->
+  <g stroke="#DCFCE7" stroke-width="4" fill="none" opacity="0.38" stroke-linecap="round">
+    <path d="M-20 430 Q180 390 390 450 T820 430"/>
+    <path d="M-20 468 Q200 422 430 486 T820 468"/>
+    <path d="M-20 508 Q220 462 460 524 T820 508"/>
+  </g>
+  <!-- Stylized crop stalks foreground -->
+  <g stroke="#14532D" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M120 510 Q122 440 112 375"/>
+    <path d="M160 515 Q162 455 170 398"/>
+    <path d="M640 510 Q636 445 648 380"/>
+    <path d="M685 515 Q688 458 676 402"/>
+  </g>
+  <g fill="#DCFCE7">
+    <ellipse cx="96" cy="400" rx="18" ry="8" transform="rotate(-30 96 400)"/>
+    <ellipse cx="132" cy="390" rx="18" ry="8" transform="rotate(28 132 390)"/>
+    <ellipse cx="186" cy="412" rx="16" ry="7" transform="rotate(25 186 412)"/>
+    <ellipse cx="662" cy="400" rx="18" ry="8" transform="rotate(30 662 400)"/>
+    <ellipse cx="628" cy="418" rx="16" ry="7" transform="rotate(-25 628 418)"/>
+    <ellipse cx="696" cy="422" rx="16" ry="7" transform="rotate(25 696 422)"/>
+  </g>
+  <!-- Small water droplet icon representing smart irrigation -->
+  <g transform="translate(278, 178)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="#FFFFFF" opacity="0.92"/>
+    <path d="M48 22 C48 22 28 46 28 58 A20 20 0 0 0 68 58 C68 46 48 22 48 22 Z" fill="#0EA5E9"/>
+    <path d="M41 56 A8 8 0 0 0 49 64" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Small sprout icon -->
+  <g transform="translate(418, 198)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="#FFFFFF" opacity="0.92"/>
+    <path d="M48 72 L48 40" stroke="#166534" stroke-width="5" stroke-linecap="round"/>
+    <path d="M48 46 C34 46 26 36 26 24 C38 24 48 32 48 46 Z" fill="#22C55E"/>
+    <path d="M48 40 C62 40 70 30 70 18 C58 18 48 26 48 40 Z" fill="#16A34A"/>
+    <path d="M30 72 Q48 64 66 72" stroke="#92400E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Simple farm barn / shed silhouette -->
+  <g transform="translate(340, 326)">
+    <rect x="18" y="34" width="84" height="50" rx="4" fill="#92400E"/>
+    <polygon points="8,38 60,6 112,38" fill="#78350F"/>
+    <rect x="46" y="54" width="28" height="30" rx="3" fill="#FEF3C7"/>
+    <line x1="60" y1="54" x2="60" y2="84" stroke="#92400E" stroke-width="2"/>
+  </g>
+</svg>

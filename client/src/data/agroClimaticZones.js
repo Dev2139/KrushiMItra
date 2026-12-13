@@ -1,0 +1,58 @@
+export const agroClimaticZonesData = [
+  {
+    zoneId: 'south_gujarat_heavy',
+    name: { en: 'South Gujarat Heavy Rainfall Zone', gu: 'દક્ષિણ ગુજરાત ભારે વરસાદ વિસ્તાર' },
+    climateNote: { en: 'High rainfall, humid coastal/sub-humid climate, deep black and alluvial soils.', gu: 'વધુ વરસાદ, ભેજવાળું હવામાન, ઊંડી કાળી અને કાંપવાળી જમીન.' },
+    rainfallCategory: 'high',
+    districts: ['Dang', 'Valsad', 'Navsari', 'Surat', 'Tapi'],
+  },
+  {
+    zoneId: 'south_gujarat',
+    name: { en: 'South Gujarat Zone', gu: 'દક્ષિણ ગુજરાત વિસ્તાર' },
+    climateNote: { en: 'Sub-humid climate with moderate-to-high monsoon rain and deep black soils.', gu: 'મધ્યમથી વધુ વરસાદ અને ઊંડી કાળી જમીન.' },
+    rainfallCategory: 'high',
+    districts: ['Bharuch', 'Narmada', 'Surat', 'Tapi'],
+  },
+  {
+    zoneId: 'middle_gujarat',
+    name: { en: 'Middle Gujarat Zone', gu: 'મધ્ય ગુજરાત વિસ્તાર' },
+    climateNote: { en: 'Sub-humid plains with fertile loamy (goradu) and alluvial soils.', gu: 'ફળદ્રુપ ગોરાડુ અને કાંપવાળી જમીન ધરાવતા મેદાનો.' },
+    rainfallCategory: 'sub_humid',
+    districts: ['Anand', 'Kheda', 'Vadodara', 'Chhota Udepur', 'Panchmahal', 'Dahod', 'Mahisagar'],
+  },
+  {
+    zoneId: 'north_gujarat',
+    name: { en: 'North Gujarat Zone', gu: 'ઉત્તર ગુજરાત વિસ્તાર' },
+    climateNote: { en: 'Semi-arid climate with light sandy-loam soils, strong Rabi spice/oilseed belt.', gu: 'અર્ધ-સૂકું હવામાન અને રેતાળ-ગોરાડુ જમીન; મસાલા અને તેલીબિયાં માટે પ્રખ્યાત.' },
+    rainfallCategory: 'semi_arid',
+    districts: ['Ahmedabad', 'Gandhinagar', 'Mehsana', 'Patan', 'Banaskantha', 'Sabarkantha', 'Aravalli'],
+  },
+  {
+    zoneId: 'bhal_coastal',
+    name: { en: 'Bhal and Coastal Zone', gu: 'ભાલ અને દરિયાકાંઠાનો વિસ્તાર' },
+    climateNote: { en: 'Low-lying saline/clayey coastal belts suited for salt-tolerant wheat, cotton, and pulses.', gu: 'નીચાણવાળી ક્ષારીય અને માટીયાળ જમીન; ભાલિયા ઘઉં અને કપાસ માટે જાણીતો વિસ્તાર.' },
+    rainfallCategory: 'semi_arid',
+    districts: ['Ahmedabad', 'Bhavnagar', 'Bharuch', 'Anand', 'Surendranagar'],
+  },
+  {
+    zoneId: 'south_saurashtra',
+    name: { en: 'South Saurashtra Zone', gu: 'દક્ષિણ સૌરાષ્ટ્ર વિસ્તાર' },
+    climateNote: { en: 'Medium black soil heartland famous for groundnut, cotton, chickpea, and mango.', gu: 'મધ્યમ કાળી જમીન; મગફળી, કપાસ, ચણા અને કેસર કેરી માટે પ્રખ્યાત.' },
+    rainfallCategory: 'semi_arid',
+    districts: ['Junagadh', 'Gir Somnath', 'Amreli', 'Porbandar', 'Bhavnagar'],
+  },
+  {
+    zoneId: 'north_saurashtra',
+    name: { en: 'North Saurashtra Zone', gu: 'ઉત્તર સૌરાષ્ટ્ર વિસ્તાર' },
+    climateNote: { en: 'Medium-to-shallow black soil with dry spells; cotton, groundnut, sesame, and onion.', gu: 'મધ્યમથી છીછરી કાળી જમીન; કપાસ, મગફળી, તલ અને ડુંગળી માટે અનુકૂળ.' },
+    rainfallCategory: 'semi_arid',
+    districts: ['Rajkot', 'Jamnagar', 'Devbhumi Dwarka', 'Morbi', 'Surendranagar', 'Botad'],
+  },
+  {
+    zoneId: 'north_west_arid',
+    name: { en: 'North-West Arid Zone (Kutch)', gu: 'ઉત્તર-પશ્ચિમ સૂકો વિસ્તાર (કચ્છ)' },
+    climateNote: { en: 'Arid climate with sandy/saline soils; hardy crops like bajra, castor, date palm, and cumin.', gu: 'સૂકું હવામાન અને રેતાળ/ક્ષારીય જમીન; બાજરી, એરંડા, ખારેક અને જીરું માટે યોગ્ય.' },
+    rainfallCategory: 'arid',
+    districts: ['Kutch', 'Patan', 'Banaskantha'],
+  },
+];
