@@ -172,9 +172,13 @@ export function Home() {
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden shadow-card-hover border-4 border-white">
                 <img
-                  src="/images/hero-farm.svg"
+                  src="https://res.cloudinary.com/urzka7oz/image/upload/v1797260824/WhatsApp_Image_2026-12-14_at_5.38.42_PM.jpg"
                   alt={pick(projectConfig.title)}
                   className="w-full h-auto object-cover"
+                  onError={(e) => {
+                    e.currentTarget.onerror = null;
+                    e.currentTarget.src = '/images/hero-farm.svg';
+                  }}
                 />
               </div>
             </div>
